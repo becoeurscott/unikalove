@@ -54,10 +54,10 @@ export function Pricing() {
       <div className="mx-auto max-w-6xl px-6">
         <Reveal className="mb-14 text-center">
           <h2 className="text-3xl font-extrabold sm:text-4xl">
-            Des tarifs pensés <span className="text-brand">pour l&apos;Afrique</span>
+            Des tarifs pensés <span className="text-brand">pour vous</span>
           </h2>
           <p className="mt-3 text-gray-500">
-            Payez en Mobile Money (Wave, Orange Money, MTN MoMo) ou par carte bancaire.
+            Payez par carte bancaire, Mobile Money ou Apple Pay — partout dans le monde.
           </p>
         </Reveal>
         <div className="grid gap-8 md:grid-cols-3">

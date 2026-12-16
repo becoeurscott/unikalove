@@ -7,20 +7,20 @@ const STEPS = [
   {
     Icon: UserRound,
     step: '01',
-    title: 'Créez votre profil',
-    text: 'Photos, centres d’intérêt, intentions — dites qui vous êtes vraiment. La vérification vous donne le badge ✓.',
+    title: 'Partagez votre foi',
+    text: "Dénomination, fréquence de culte, importance de la foi — dites qui vous êtes en Christ. La vérification vous donne le badge ✓.",
   },
   {
     Icon: Sparkles,
     step: '02',
-    title: "L'IA vous propose",
-    text: 'Une sélection du jour, courte et pertinente. Notre IA apprend de vos préférences, pas de swipe infini.',
+    title: "L'IA vous guide",
+    text: "Une sélection du jour basée sur vos valeurs spirituelles. Notre IA apprend vos préférences de foi, pas de swipe infini.",
   },
   {
     Icon: HeartHandshake,
     step: '03',
-    title: 'Rencontrez en sécurité',
-    text: 'Discutez, appelez, rencontrez. Icebreakers IA, modération continue et outils de signalement.',
+    title: 'Construisez en confiance',
+    text: "Discutez, priez, rencontrez. Coach IA chrétien, modération bienveillante et communauté de confiance.",
   },
 ];
 
@@ -30,7 +30,7 @@ export function HowItWorks() {
       <div className="mx-auto max-w-6xl px-6">
         <Reveal className="mb-14 text-center">
           <h2 className="text-3xl font-extrabold sm:text-4xl">Comment ça marche</h2>
-          <p className="mt-3 text-gray-500">Trois étapes vers une histoire vraie.</p>
+          <p className="mt-3 text-gray-500">Trois étapes vers une histoire bénie.</p>
         </Reveal>
         <div className="grid gap-10 md:grid-cols-3">
           {STEPS.map((s, i) => (

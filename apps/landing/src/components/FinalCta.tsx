@@ -18,12 +18,12 @@ export function FinalCta() {
         </Reveal>
         <Reveal delay={1}>
           <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
-            Commencez votre histoire <span className="text-brand">aujourd&apos;hui</span>
+            Dieu a quelqu&apos;un <span className="text-brand">pour vous</span>
           </h2>
         </Reveal>
         <Reveal delay={2}>
           <p className="mt-4 text-white/70">
-            Rejoignez des milliers de célibataires sincères, en Afrique et partout dans le monde.
+            Rejoignez des milliers de chrétiens célibataires qui cherchent une relation bénie par Dieu.
           </p>
         </Reveal>
         <Reveal delay={3}>

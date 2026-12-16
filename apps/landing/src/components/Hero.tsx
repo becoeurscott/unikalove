@@ -6,13 +6,7 @@ import { Logo } from './Logo';
 
 const APP = process.env.NEXT_PUBLIC_APP_URL ?? 'http://localhost:3000';
 
-const WORDS = ["L'amour", "n'a", 'pas', 'de', 'frontières'];
-
-const OAUTH = [
-  { label: 'Continuer avec Google', classes: 'bg-white text-gray-700' },
-  { label: 'Continuer avec Facebook', classes: 'bg-[#1877F2] text-white' },
-  { label: 'Continuer avec Apple', classes: 'bg-black text-white ring-1 ring-white/20' },
-];
+const WORDS = ["L'amour", 'selon', 'le', 'cœur', 'de', 'Dieu'];
 
 export function Hero() {
   return (
@@ -57,8 +51,8 @@ export function Hero() {
             transition={{ delay: 1.1, duration: 0.8 }}
             className="mt-5 max-w-md text-lg text-white/80"
           >
-            Rencontrez des personnes sincères et construisez une histoire vraie. Le dating repensé
-            pour l&apos;Afrique et sa diaspora, propulsé par l&apos;IA.
+            Rencontrez des chrétiens sincères et construisez une histoire bénie. Le dating
+            repensé pour les croyants du monde entier, propulsé par l&apos;IA.
           </motion.p>
         </div>
 
@@ -68,8 +62,8 @@ export function Hero() {
           transition={{ delay: 0.7, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="mx-auto w-full max-w-sm rounded-3xl bg-white/95 p-7 shadow-2xl backdrop-blur"
         >
-          <h2 className="text-center text-lg font-bold text-brand">Commencez votre histoire</h2>
-          <p className="mb-5 text-center text-sm text-gray-500">Inscrivez-vous gratuitement</p>
+          <h2 className="text-center text-lg font-bold text-brand">Trouvez l&apos;amour en Christ</h2>
+          <p className="mb-5 text-center text-sm text-gray-500">Rejoignez la communauté — c&apos;est gratuit</p>
           <div className="space-y-2.5">
             <motion.a
               whileHover={{ scale: 1.02 }}
@@ -79,15 +73,12 @@ export function Hero() {
             >
               <Mail size={16} /> S&apos;inscrire avec e-mail
             </motion.a>
-            {OAUTH.map((o) => (
-              <a
-                key={o.label}
-                href={`${APP}/register`}
-                className={`flex w-full items-center justify-center rounded-xl py-2.5 text-sm font-medium shadow ${o.classes}`}
-              >
-                {o.label}
-              </a>
-            ))}
+            <a
+              href={`${APP}/register`}
+              className="flex w-full items-center justify-center rounded-xl bg-white py-2.5 text-sm font-medium text-gray-700 shadow"
+            >
+              Continuer avec Google
+            </a>
           </div>
           <p className="mt-4 text-center text-sm text-gray-500">
             Déjà un compte ?{' '}

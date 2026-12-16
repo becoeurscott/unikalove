@@ -8,47 +8,47 @@ import { TestimonialDrift, type Voice } from './TestimonialDrift';
 const VOICES: Voice[] = [
   {
     quote:
-      'On a matché grâce à la sélection du jour. Six mois plus tard, on prépare notre premier voyage ensemble.',
-    name: 'Aïcha & Kofi',
-    photo: '/photos/photo-5.webp',
-    role: 'Ensemble depuis 6 mois',
-    city: 'Douala ↔ Accra',
+      "On priait chacun de notre côté pour trouver l'amour. Dieu nous a réunis sur UnikaLove. Nous nous marions en juin.",
+    name: 'Grace & Thierry',
+    photo: '/photos/photo-7.webp',
+    role: 'Fiancés',
+    city: 'Yaoundé',
     tint: '#FDECF2',
     verified: true,
   },
   {
     quote:
-      'Enfin une appli où je me sens en sécurité. Les profils vérifiés changent tout, je ne perds plus mon temps avec de faux comptes.',
-    name: 'Mariama',
+      "Enfin une appli où je retrouve des chrétiens sincères. Les profils vérifiés et les valeurs partagées changent tout.",
+    name: 'Sarah',
     photo: '/photos/photo-1.webp',
     role: 'Profil vérifié',
-    city: 'Dakar',
+    city: 'Paris',
     tint: '#D6336C',
     verified: true,
   },
   {
     quote:
-      "Depuis la diaspora, retrouver quelqu'un qui partage ma culture semblait impossible. Plus maintenant.",
-    name: 'Serge',
+      "Trouver quelqu'un qui partage ma foi semblait impossible en diaspora. UnikaLove m'a prouvé le contraire.",
+    name: 'David',
     photo: '/photos/photo-2.webp',
     role: 'Diaspora',
-    city: 'Paris',
+    city: 'Londres',
     tint: '#F5EBD6',
   },
   {
     quote:
-      "Les suggestions de l'IA sont bluffantes. Trois matchs, trois vraies conversations — pas de swipe à l'infini.",
-    name: 'Ngozi',
+      "L'IA comprend ce qui compte pour moi : ma dénomination, mon engagement dans l'église. Trois matchs, trois vraies conversations.",
+    name: 'Ruth',
     photo: '/photos/photo-11.webp',
-    role: 'Matchs intelligents',
-    city: 'Lagos',
+    role: 'Matchs par la foi',
+    city: 'Atlanta',
     tint: '#E8DCF7',
     verified: true,
   },
   {
     quote:
-      "Les icebreakers m'ont débloqué. Je ne savais jamais quoi écrire, maintenant les conversations démarrent seules.",
-    name: 'Ibrahim',
+      "Le coach IA m'aide à briser la glace avec des sujets de foi. Les conversations sont profondes dès le premier message.",
+    name: 'Daniel',
     photo: '/photos/photo-13.webp',
     role: 'Coach IA',
     city: 'Abidjan',
@@ -57,28 +57,28 @@ const VOICES: Voice[] = [
   },
   {
     quote:
-      'On habitait à 3 km sans jamais se croiser. UnikaLove nous a présentés un mardi soir.',
-    name: 'Grace & Thierry',
-    photo: '/photos/photo-7.webp',
-    role: 'Fiancés 💍',
-    city: 'Yaoundé',
+      "On fréquentait la même dénomination sans se connaître. UnikaLove nous a présentés un mardi soir.",
+    name: 'Esther & Paul',
+    photo: '/photos/photo-5.webp',
+    role: 'Ensemble depuis 6 mois',
+    city: 'Douala',
     tint: '#A87B14',
     verified: true,
   },
   {
     quote:
-      'La modération est réactive. J’ai signalé un profil douteux le matin, il avait disparu à midi.',
-    name: 'Fatou',
+      "Je me sens en sécurité dans cette communauté de croyants. La modération est réactive et bienveillante.",
+    name: 'Deborah',
     photo: '/photos/photo-12.webp',
-    role: 'Sécurité',
-    city: 'Abidjan',
+    role: 'Communauté',
+    city: 'Kinshasa',
     tint: '#D9EEF5',
     verified: true,
   },
   {
     quote:
-      'Cinq profils par jour, choisis avec soin. Je passe moins de temps sur l’appli et je rencontre plus de monde.',
-    name: 'Emeka',
+      "Cinq profils par jour, choisis selon mes valeurs chrétiennes. Qualité, pas quantité — comme Dieu le veut.",
+    name: 'Samuel',
     photo: '/photos/photo-8.webp',
     role: 'Sélection du jour',
     city: 'Lagos',
@@ -87,8 +87,8 @@ const VOICES: Voice[] = [
 ];
 
 const STATS = [
-  { value: '12 000+', label: 'membres actifs' },
-  { value: '3 600+', label: 'matchs créés' },
+  { value: '12 000+', label: 'chrétiens actifs' },
+  { value: '3 600+', label: 'matchs bénis' },
   { value: '54', label: 'pays connectés' },
   { value: '4,8/5', label: 'note moyenne' },
 ];
@@ -102,16 +102,16 @@ export function Testimonials() {
         <Reveal className="mb-4 text-center">
           <span className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-brand shadow-sm">
             <Star size={13} className="fill-brand-gold text-brand-gold" />
-            Ils ont trouvé leur histoire
+            Dieu a guidé leurs pas
           </span>
         </Reveal>
         <Reveal delay={1} className="mb-12 text-center">
           <h2 className="text-3xl font-extrabold sm:text-4xl">
-            Des histoires <span className="text-brand">vraies</span>
+            Des histoires <span className="text-brand">bénies</span>
           </h2>
           <p className="mx-auto mt-3 max-w-lg text-gray-500">
-            Des milliers de célibataires se rencontrent chaque semaine sur UnikaLove, en Afrique
-            et partout dans le monde.
+            Des milliers de chrétiens célibataires se rencontrent chaque semaine sur UnikaLove,
+            partout dans le monde.
           </p>
         </Reveal>
       </div>

@@ -27,7 +27,7 @@ export function Footer() {
           </a>
         </nav>
         <p className="text-xs text-white/70">
-          © {new Date().getFullYear()} UnikaLove — Connecter les cœurs, célébrer l&apos;amour.
+          © {new Date().getFullYear()} UnikaLove — L&apos;amour selon le cœur de Dieu.
         </p>
       </div>
     </footer>
