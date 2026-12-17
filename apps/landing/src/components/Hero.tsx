@@ -73,12 +73,6 @@ export function Hero() {
             >
               <Mail size={16} /> S&apos;inscrire avec e-mail
             </motion.a>
-            <a
-              href={`${APP}/register`}
-              className="flex w-full items-center justify-center rounded-xl bg-white py-2.5 text-sm font-medium text-gray-700 shadow"
-            >
-              Continuer avec Google
-            </a>
           </div>
           <p className="mt-4 text-center text-sm text-gray-500">
             Déjà un compte ?{' '}
