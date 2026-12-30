@@ -11,15 +11,19 @@ const WORDS = ["L'amour", 'selon', 'le', 'cœur', 'de', 'Dieu'];
 export function Hero() {
   return (
     <section className="relative flex min-h-screen items-center overflow-hidden bg-black">
-      <video
-        className="absolute inset-0 h-full w-full object-cover opacity-60 motion-reduce:hidden"
-        src="/hero.mp4"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="metadata"
-      />
+      <div className="absolute inset-0 opacity-60">
+        <img src="/hero-poster.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
+        <video
+          className="absolute inset-0 h-full w-full object-cover motion-reduce:hidden"
+          src="/hero.mp4"
+          poster="/hero-poster.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+        />
+      </div>
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/80" />
 
       <div className="relative z-10 mx-auto grid w-full max-w-6xl gap-12 px-6 pb-16 pt-32 lg:grid-cols-2 lg:items-center">
