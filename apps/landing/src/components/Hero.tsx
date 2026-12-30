@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { ChevronDown, Mail } from 'lucide-react';
+import { useEffect, useRef } from 'react';
 import { Logo } from './Logo';
 
 const APP = process.env.NEXT_PUBLIC_APP_URL ?? 'http://localhost:3000';
@@ -9,21 +10,41 @@ const APP = process.env.NEXT_PUBLIC_APP_URL ?? 'http://localhost:3000';
 const WORDS = ["L'amour", 'selon', 'le', 'cœur', 'de', 'Dieu'];
 
 export function Hero() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  // React leaves `muted` out of the server HTML, and mobile browsers refuse to autoplay a video
+  // that isn't muted; Low Power Mode blocks autoplay outright. Mute in code, then retry on the first gesture.
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    video.muted = true;
+    video.defaultMuted = true;
+    const tryPlay = () => {
+      video.play().catch(() => {});
+    };
+    tryPlay();
+    const events = ['touchstart', 'click', 'scroll', 'keydown'] as const;
+    const onGesture = () => {
+      tryPlay();
+      events.forEach((e) => window.removeEventListener(e, onGesture));
+    };
+    events.forEach((e) => window.addEventListener(e, onGesture, { passive: true }));
+    return () => events.forEach((e) => window.removeEventListener(e, onGesture));
+  }, []);
+
   return (
     <section className="relative flex min-h-screen items-center overflow-hidden bg-black">
-      <div className="absolute inset-0 opacity-60">
-        <img src="/hero-poster.jpg" alt="" className="absolute inset-0 h-full w-full object-cover" />
-        <video
-          className="absolute inset-0 h-full w-full object-cover motion-reduce:hidden"
-          src="/hero.mp4"
-          poster="/hero-poster.jpg"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-        />
-      </div>
+      <video
+        ref={videoRef}
+        className="absolute inset-0 h-full w-full object-cover opacity-60"
+        src="/hero.mp4"
+        poster="/hero-poster.jpg"
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="auto"
+      />
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/80" />
 
       <div className="relative z-10 mx-auto grid w-full max-w-6xl gap-12 px-6 pb-16 pt-32 lg:grid-cols-2 lg:items-center">
